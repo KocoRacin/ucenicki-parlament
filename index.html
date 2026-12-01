@@ -632,6 +632,101 @@
     </form>
   </div>
 </section>
+
+    
+<section class="section" id="violence">
+
+  <div class="section-heading">
+    <h2>Пријавување насилство</h2>
+    <p>
+      Секој ученик има право на безбедна училишна средина.
+      Доколку си доживеал/а или си забележал/а насилство,
+      можеш да го пријавиш преку оваа форма.
+    </p>
+  </div>
+
+  <div class="card form-card">
+
+    <div class="notice">
+      <strong>Важно:</strong>
+      Пријавата се испраќа на е-поштата на Ученичкиот парламент.
+      Името не е задолжително. Не внесувај лозинки, адреса
+      или телефонски број. Ако си во непосредна опасност,
+      веднаш обрати се кај наставник, педагог, психолог
+      или друг доверлив возрасен. Не чекај одговор преку формата.
+    </div>
+
+    <form
+      id="violenceForm"
+      action="https://formsubmit.co/ucenickiparlament26.27@gmail.com"
+      method="POST">
+
+      <input type="hidden" name="_subject"
+        value="Нова пријава за насилство - Ученички парламент">
+
+      <input type="hidden" name="_template" value="table">
+      <input type="hidden" name="_captcha" value="false">
+
+      <input type="hidden" name="_next"
+        value="https://kocoracin.github.io/ucenicki-parlament/">
+
+      <input
+        type="text"
+        name="_honey"
+        tabindex="-1"
+        autocomplete="off"
+        style="position:absolute;left:-10000px"
+        aria-hidden="true">
+
+      <label for="violenceName">
+        Име и презиме (незадолжително)
+      </label>
+
+      <input
+        type="text"
+        id="violenceName"
+        name="Име и презиме"
+        maxlength="80"
+        placeholder="Може да остане празно">
+
+      <label for="violenceClass">
+        Одделение (препорачливо)
+      </label>
+
+      <input
+        type="number"
+        id="violenceClass"
+        name="Одделение"
+        min="4"
+        max="9"
+        placeholder="На пример: 9">
+
+      <label for="violenceDescription">
+        Опиши го насилството или проблемот
+      </label>
+
+      <textarea
+        id="violenceDescription"
+        name="Опис на пријавата"
+        maxlength="4000"
+        required
+        placeholder="Опиши што се случило, каде се случило и кога, доколку ги знаеш овие информации...">
+      </textarea>
+
+      <p class="small-note">
+        Името не е задолжително. Обиди се да дадеш јасен и точен
+        опис за пријавата да може полесно да се разгледа.
+      </p>
+
+      <button class="button primary" type="submit">
+        Испрати пријава
+      </button>
+
+    </form>
+  </div>
+
+</section>
+
     
 
     <section class="section" id="news">
